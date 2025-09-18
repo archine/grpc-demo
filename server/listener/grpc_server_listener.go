@@ -69,6 +69,8 @@ func (g *GrpcServerListener) OnContainerRefreshAfter(ctx app.ApplicationContext)
 	signal.Notify(stopSignalCh, syscall.SIGTERM, syscall.SIGINT)
 	<-stopSignalCh
 
-	gplog.Info("Received shutdown signal, starting graceful shutdown...")
+	gplog.Info("Received shutdown signal, starting graceful shutdown")
 	g.server.GracefulStop()
+
+	gplog.Info("gRPC server shutdown completed successfully")
 }

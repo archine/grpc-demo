@@ -1,8 +1,9 @@
 package main
 
 import (
+	"server/listener"
+
 	ginplus "github.com/archine/gin-plus/v4"
-	"github.com/archine/grpc-demo/server/listener"
 )
 
 func main() {
